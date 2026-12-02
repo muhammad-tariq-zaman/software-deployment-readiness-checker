@@ -1,0 +1,6 @@
+package,version,target_hosts,tested,rollback_plan,signed,change_approved
+Chrome,132.0.1,120,yes,yes,yes,yes
+Zoom,6.2.0,85,yes,yes,no,yes
+Slack,4.40.0,60,yes,no,yes,no
+Notepad++,8.7.0,40,no,no,yes,no
+VS Code,1.96.0,150,yes,yes,yes,yes
